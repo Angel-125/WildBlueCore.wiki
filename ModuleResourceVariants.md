@@ -9,15 +9,15 @@ EXTRA_INFO
 ```
 ModuleResourceVariants recognizes the following: 
 
-resourceName: The name of a single resource to modify on the part. 
+**resourceName**: The name of a single resource to modify on the part. 
 
-amount: The new amount of resource that will be applied to the part's resource. This can only happen in the VAB/SPH. 
+**amount**: The new amount of resource that will be applied to the part's resource. This can only happen in the VAB/SPH. 
 
-maxAmount: The new maximum amount of resource that will be applied to the part's resource. This can happen both in the VAB/SPH and in flight. 
+**maxAmount**: The new maximum amount of resource that will be applied to the part's resource. This can happen both in the VAB/SPH and in flight. 
 
-packedVolumeLimit: If the part has a ModuleInventoryPart, then its storage limit will be updated. Similarly, if the part has a WBIOmniStorage part module, then its maximum storage volume will be updated as well. 
+**packedVolumeLimit**: If the part has a ModuleInventoryPart, then its storage limit will be updated. Similarly, if the part has a WBIOmniStorage part module, then its maximum storage volume will be updated as well. 
 
-volumeMultiplier: This only applies to ModuleInventoryPart and WBIOmniStorage. It computes their new storage volume, in liters, by multiplying resourceVolume by volumeMultiplier. 
+**volumeMultiplier**: This only applies to ModuleInventoryPart and WBIOmniStorage. It computes their new storage volume, in liters, by multiplying resourceVolume by volumeMultiplier. 
 
 ModuleResourceVariants can also have its own VARIANT config nodes that will be applied when the part's variant changes. Below is an example: 
 ```
