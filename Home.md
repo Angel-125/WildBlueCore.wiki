@@ -21,6 +21,3 @@ Wild Blue Core is a lightweight plugin containing part modules used in various W
 [ModuleWearableItem](KerbalGear.ModuleWearableItem)
 
 [ModuleEVAOverrides](KerbalGear.ModuleEVAOverrides)
-
-`This is sample code
-This works?`
