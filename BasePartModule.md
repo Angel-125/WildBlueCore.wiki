@@ -3,6 +3,8 @@ Just a simple base class to handle common functionality
         
 ## Fields
 
+### debugMode
+Flag to indicate whether or not the module is in debug mode.
 ### moduleID
 ID of the module. Used to find the proper config node.
 ## Methods
