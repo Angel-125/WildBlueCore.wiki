@@ -49,6 +49,7 @@ To define ModuleResourceVariants:
             MODULE
             {
                 name = ModuleResourceVariants
+                resourceVolume = 6000
                 // You can specify resource variants for the part that will be applied when you change the part's variant.
                 VARIANT
                 {
