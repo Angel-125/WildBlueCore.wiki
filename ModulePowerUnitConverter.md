@@ -8,6 +8,8 @@ This module converts Power Units from Breaking Ground Science to Electric Charge
             MODULE
             {
                 name = ModulePowerUnitConverter
+                isActive = true
+                isConsuming = false
                 ecPerPowerUnit = 0.25
                 maxPowerUnitsProduced = 10
             }
