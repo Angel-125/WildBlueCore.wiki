@@ -2,6 +2,7 @@
 This module represents an equippable cargo item that appears as a 3D model on the kerbal. When equipping the item, this part module can also activate one or more part modules on the kerbal that provide various abilities. For example, an item can activate the ModuleEVAOverrides to improve the kerbal's swim speed. The activated part modules are defined in KERBAL_EVA_MODULES config nodes. You can have more than one ModuleWearableItem part module per cargo part.
             
             
+> #### Example
 ```
 
                MODULE
@@ -38,7 +39,9 @@ This module represents an equippable cargo item that appears as a 3D model on th
                     // Separate names with a semicolon.
                     evaModules = ModuleEVADiveComputer
                }
-            ```
+            
+```
+
             
         
 ## Fields
