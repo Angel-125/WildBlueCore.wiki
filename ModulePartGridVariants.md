@@ -1,5 +1,24 @@
             
 This is a specialized class that creates a two-dimensional grid of meshes from a collection of meshes provided by the model. While it is possible to duplicate multiple copies of a single transform, research shows that the part's radial attachment system gets messed up when you do that. So for now, we have a grid that is limited by the total number of meshes in the model.
+            
+            
+> #### Example
+```
+
+            MODULE
+            {
+                name = ModulePartGridVariants
+                totalRows = 6
+                totalColumns = 6
+                elementTransformName = yardFrameAngled37-30
+                elementLength = 3.75
+                elementWidth = 3.75
+                elementHeight = 0.1875
+            }
+            
+```
+
+            
         
 ## Fields
 

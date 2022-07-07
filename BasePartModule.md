@@ -1,5 +1,20 @@
             
-Just a simple base class to handle common functionality
+This is a simple base class that defines common functionality. Part modules should derive from it; it's not intended to be used directly in a part config.
+            
+            
+> #### Example
+```
+
+            MODULE
+            {
+                name = BasePartModule
+                moduleId = warpEngine
+                debugMode = true
+            }
+            
+```
+
+            
         
 ## Fields
 

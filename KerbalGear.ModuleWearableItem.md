@@ -8,35 +8,13 @@ This module represents an equippable cargo item that appears as a 3D model on th
                MODULE
                {
                     name = ModuleWearableItem
-                    
-                    // ID of the module. This should be unique within the part.
                     moduleID = SCUBA Tank
-                    
-                    // Where to place the item, such as on the back of the kerbal, the end of the backpack. etc.
-                    // back: The back of the kerbal.
-                    // backOrJetpack: The back of the kerbal, or the back of the jetpack if the kerbal is carrying a jetpack.
-                    // leftFoot: The left foot of the kerbal.
-                    // rightFoot: The right foot of the kerbal.
                     bodyLocation = back
-                    
-                    // Name of the high-level anchor transform. This will follow the bodyLocation bone as it moves.
                     anchorTransform = scubaTank
-                    
-                    // Name of the 3D model. This will be rotated and positioned relative to the anchorTransform.
                     meshTransform = tankMesh
-                    
-                    // Position offset of the meshTransform
                     positionOffset = 0.0000, 0.0200, 0.0900
-                    
-                    // Position offset of the meshTransform when the kerbal has a jetpack.
-                    // Requires equipLocation = backOrJetpack
                     positionOffsetJetpack = 0,0,0
-                    
-                    // Rotation offset of the meshTransform
                     rotationOffset = -70.0000, 0.0000, 0.0000
-                    
-                    // Name of the part modules to enable on the kerbal when you equip the wearable item.
-                    // Separate names with a semicolon.
                     evaModules = ModuleEVADiveComputer
                }
             
@@ -49,7 +27,7 @@ This module represents an equippable cargo item that appears as a 3D model on th
 ### moduleID
 ID of the module. This should be unique to the part.
 ### bodyLocation
-Where to place the item, such as on the back of the kerbal, the end of the backpack. etc.
+Where to place the item, such as on the back of the kerbal, the end of the backpack. etc. back: The back of the kerbal. backOrJetpack: The back of the kerbal, or the back of the jetpack if the kerbal is carrying a jetpack. leftFoot: The left foot of the kerbal. rightFoot: The right foot of the kerbal.
 ### anchorTransform
 Name of the high-level anchor transform. This will follow the bodyLocation bone as it moves.
 ### meshTransform

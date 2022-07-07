@@ -1,5 +1,20 @@
             
 This module converts Power Units from Breaking Ground Science to Electric Charge and vice-versa.
+            
+            
+> #### Example
+```
+
+            MODULE
+            {
+                name = ModulePowerUnitConverter
+                ecPerPowerUnit = 0.25
+                maxPowerUnitsProduced = 10
+            }
+            
+```
+
+            
         
 ## Fields
 
