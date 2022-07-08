@@ -1,7 +1,7 @@
             
 A small helper class to update a part's resources when a part variant is applied. ModulePartVariants defines one or more VARIANT config nodes, and each node can have a EXTRA_INFO within its config. EXTRA_INFO uses key/value pairs to define its data. ModuleResourceVariants can also define its own VARIANT nodes. When ModulePartVariants fires its onVariantApplied event, and the name of the event matches one of ModuleResourceVariants's VARIANT nodes, then ModuleResourceVariants's variant will be applied. Currently ModuleResourceVariants only supports RESOURCE nodes in its VARIANT node.
             
-ModulePartVariants can define EXTRA_INFO as part of its VARIANT node, and ModuleResourceVariants can read some of the values defined in the EXTRA_INFO. here's an example:
+ModulePartVariants can define EXTRA_INFO as part of its VARIANT node, and ModuleResourceVariants can read some of the values defined in the EXTRA_INFO. here's an example:  
             
             
 > #### Example
@@ -40,7 +40,7 @@ ModulePartVariants can define EXTRA_INFO as part of its VARIANT node, and Module
 
             
             
-To define ModuleResourceVariants:
+To define ModuleResourceVariants:  
             
             
 > #### Example
