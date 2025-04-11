@@ -1,5 +1,6 @@
 Recent changes to the suite of Wild Blue Industries mods may cause KSP to complain that craft files are missing part modules. You might see a screen like this:
 ![](SadKSP.png)
+
 To get around this problem (Windows only):
 - Backup your save game folder before proceeding.
 1. Navigate to the WildBlueIndustries/00WildBlueCore/Plugins folder.
